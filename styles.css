@@ -1,0 +1,655 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#fff,#ffe6ee);
+text-align:center;
+overflow-x:hidden;
+
+}
+
+/* TITULOS */
+
+.title{
+
+font-family:'Great Vibes',cursive;
+font-size:3rem;
+margin-top:40px;
+color:#ff4d6d;
+
+}
+
+.subtitle{
+
+margin-bottom:40px;
+color:#555;
+
+}
+
+/* PANTALLA INICIO */
+
+#startScreen{
+
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+gap:30px;
+padding:20px;
+
+}
+
+#startBtn{
+
+padding:15px 40px;
+font-size:1.2rem;
+border:none;
+border-radius:40px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+#startBtn:hover{
+
+transform:scale(1.1);
+
+}
+
+/* CONTENIDO PRINCIPAL */
+
+#mainContent{
+
+display:none;
+padding:20px;
+max-width:1200px;
+margin:auto;
+
+}
+
+/* GALERIA RESPONSIVE */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+margin-top:50px;
+
+width:100%;
+
+}
+
+/* TARJETAS */
+
+.card{
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+
+padding:10px;
+
+transition:0.3s;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:space-between;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+
+}
+
+/* IMAGENES */
+
+.card img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+border-radius:12px;
+
+}
+
+/* TEXTO FOTO */
+
+.card p{
+
+margin-top:10px;
+
+font-size:0.95rem;
+
+color:#444;
+
+}
+
+/* CARTA */
+
+.letter{
+
+max-width:650px;
+
+margin:60px auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:15px;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+
+line-height:1.6;
+
+}
+
+/* PREGUNTA */
+
+.question{
+
+margin-top:60px;
+
+}
+
+.question h2{
+
+font-size:1.8rem;
+color:#ff4d6d;
+
+}
+
+/* BOTONES */
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin-top:25px;
+
+flex-wrap:wrap;
+
+}
+
+#yes{
+
+background:#ff4d6d;
+
+color:white;
+
+padding:15px 40px;
+
+font-size:1.2rem;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+animation:pulse 1.5s infinite;
+
+}
+
+#no{
+
+background:#ddd;
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+}
+
+/* ANIMACION BOTON */
+
+@keyframes pulse{
+
+0%{transform:scale(1)}
+50%{transform:scale(1.1)}
+100%{transform:scale(1)}
+
+}
+
+/* MENSAJE FINAL */
+
+#success{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100vh;
+
+background:#ffd6e0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:2rem;
+
+display:none;
+
+padding:20px;
+
+}
+
+/* CORAZONES */
+
+.hearts{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+}
+
+.heart{
+
+position:absolute;
+
+color:#ff4d6d;
+
+font-size:20px;
+
+animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-100px);
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(100vh);
+opacity:0;
+
+}
+
+}
+
+/* RESPONSIVE MOVIL */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:2.3rem;
+
+}
+
+.gallery{
+
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+
+gap:15px;
+
+}
+
+.card img{
+
+height:200px;
+
+}
+
+.letter{
+
+padding:25px;
+
+}
+
+.question h2{
+
+font-size:1.5rem;
+
+}
+
+#yes,#no{
+
+padding:12px 30px;
+
+font-size:1rem;
+
+}
+
+}
+
+/* BOTON VER FOTO */
+
+.verFoto{
+
+margin-top:10px;
+
+padding:10px;
+
+border:none;
+
+background:#ff4d6d;
+
+color:white;
+
+border-radius:20px;
+
+cursor:pointer;
+
+font-size:0.9rem;
+
+transition:0.3s;
+
+}
+
+.verFoto:hover{
+
+transform:scale(1.05);
+
+background:#ff3355;
+
+}
+
+/* VISOR DE IMAGEN */
+
+#visorImagen{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.85);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:999;
+
+}
+
+#visorImagen img{
+
+max-width:90%;
+
+max-height:80%;
+
+border-radius:15px;
+
+box-shadow:0 0 20px rgba(255,255,255,0.4);
+
+}
+
+/* BOTON CERRAR */
+
+#cerrarFoto{
+
+margin-top:20px;
+
+padding:10px 25px;
+
+background:#ff4d6d;
+
+color:white;
+
+border:none;
+
+border-radius:25px;
+
+font-size:1rem;
+
+cursor:pointer;
+
+}
+
+/* MENSAJE FINAL */
+
+#success{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+color:white;
+font-family:'Poppins', sans-serif;
+animation:aparecer 1s ease;
+}
+
+#success h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.flowers{
+font-size:40px;
+margin-top:20px;
+animation:flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+/* corazones flotando */
+
+.corazon{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:subir 5s linear infinite;
+}
+
+@keyframes subir{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+
+/* PANTALLA INICIAL */
+
+#startScreen{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fecfef);
+font-family:'Poppins', sans-serif;
+}
+
+/* SOBRE */
+
+.envelope{
+position:relative;
+width:300px;
+height:200px;
+background:#ff6b81;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* TAPA DEL SOBRE */
+
+.flap{
+position:absolute;
+top:0;
+width:0;
+height:0;
+border-left:150px solid transparent;
+border-right:150px solid transparent;
+border-bottom:100px solid #ff4757;
+top:-100px;
+}
+
+/* CARTA DENTRO */
+
+.letterInside{
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.letterInside h2{
+font-family:'Great Vibes', cursive;
+font-size:28px;
+margin-bottom:10px;
+}
+
+.letterInside p{
+font-size:14px;
+margin-bottom:15px;
+}
+
+/* BOTON */
+
+#startBtn{
+background:white;
+color:#ff4757;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+#startBtn:hover{
+background:#ffe0e6;
+transform:scale(1.05);
+}
+
+.envelope:hover{
+transform:scale(1.05);
+transition:0.4s;
+}
+
+/* CONTENEDOR DEL CORAZON */
+
+.heartContainer{
+margin-top:40px;
+text-align:center;
+}
+
+/* FORMA DEL CORAZON */
+
+.heart{
+position:relative;
+width:150px;
+height:150px;
+background:#ff4d6d;
+margin:40px auto;
+transform:rotate(-45deg);
+overflow:hidden;
+}
+
+.heart::before,
+.heart::after{
+content:"";
+position:absolute;
+width:150px;
+height:150px;
+background:#ff4d6d;
+border-radius:50%;
+}
+
+.heart::before{
+top:-75px;
+left:0;
+}
+
+.heart::after{
+left:75px;
+top:0;
+}
+
+/* RELLENO */
+
+.heartFill{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:0%;
+background:#ff8fab;
+transition:height 3s ease;
+}
+
+/* TEXTO */
+
+.heartText{
+margin-top:20px;
+font-size:18px;
+color:#ff4d6d;
+font-weight:500;
+}

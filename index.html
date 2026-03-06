@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PARA MI PERUANITA FAV <3 </title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- MUSICA -->
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- PANTALLA INICIAL -->
+
+<section id="startScreen">
+
+<div class="envelope">
+
+<div class="flap"></div>
+
+<div class="letterInside">
+
+<h2>💌 Para ti Eli</h2>
+
+<p>Tengo algo muy especial para mostrarte...</p>
+
+<button id="startBtn">Abrir carta :D </button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CORAZONES -->
+
+<div class="hearts"></div>
+
+<!-- CONTENIDO PRINCIPAL -->
+
+<div id="mainContent">
+
+<h1 class="title">Para la peruanita que cambió mi mundo <3 </h1>
+
+<p class="subtitle">Hay algo que quiero decirte...</p>
+
+<!-- GALERIA -->
+
+<section class="gallery">
+
+<div class="card">
+<img src="fotos/llamada.jpg">
+<p>Nuestra llamada más larga (11 horitas no mas )</p>
+<button class="verFoto" onclick="abrirFoto('fotos/llamada.jpg')">
+Dale aquí para ver completa la imagen peruanita 💗
+</button>
+</div>
+
+<div class="card">
+<img src="fotos/roblox.jpg">
+<p> me gusta acarrearte en robloxito 🎮💗</p>
+<button class="verFoto" onclick="abrirFoto('fotos/roblox.jpg')">
+Dale aquí para ver completa la imagen peruanita 💗
+</button>
+</div>
+
+<div class="card">
+<img src="fotos/ojitos.jpg">
+<p>Me encantan tus ojitoss <3   </p>
+<button class="verFoto" onclick="abrirFoto('fotos/ojitos.jpg')">
+Dale aquí para ver completa la imagen peruanita 💗
+</button>
+</div>
+
+<div class="card">
+<img src="fotos/hermosa.jpg">
+<p>Eres muy preciosa, me traes loco mujer </p>
+<button class="verFoto" onclick="abrirFoto('fotos/hermosa.jpg')">
+Dale aquí para ver completa la imagen peruanita 💗
+</button>
+</div>
+
+</section>
+
+<!-- CARTA -->
+
+<section class="letter">
+
+<h2>Un mensajito for youu <3 💌</h2>
+
+<p>
+
+Peruanita, Eli, Amor, princesa, te agradezco por estar siempre para mi, por ser tan linda conmigo y por hacerme sentir especial cada día.
+Me encanta tu personalidad tu humor ngro JAJA, tus celos me encantan, eres una chica muy hermosa en todos los aspectos, y me siento muy afortunado de tenerte en mi vida.
+</p>
+
+<p>
+Sé que a veces quizá la cague o te haga sentir mal. A veces en el momento no me doy cuenta de lo que hago o digo, pero después trato de arreglar las cosas porque no me gusta verte así. Siempre quiero que estés bien, que te sientas bien conmigo y que yo pueda o sea  tu lugar seguro.
+</p>
+
+También quiero que sepas que no me gusta cuando ocultas cosas o cuando sientes que no puedes contarme algo. Eli siempre voy a preferir que me digas las cosas. Te amo demasiado mi princesa <3
+
+Por eso quería preguntarte algo que es necesarioo...
+
+</p>
+
+</section>
+
+<!-- PREGUNTA -->
+
+<section class="question">
+
+<h2> Puedo ser tu novio Eli?</h2>
+
+<div class="buttons">
+
+<button id="yes">yess <3 </button>
+
+<button id="no">noo :( </button>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- MENSAJE FINAL -->
+
+<div id="success">
+
+<h1>TE AMO MUCHO PRINCESA <3 </h1>
+
+<p>esto es solo el comienzo de algo muy lindo (futuramente nos vamos a casar ehh) </p>
+
+<p>amor, ya que somos pareja pasame todas tus contra de todas tus cuentas JAJA (es bromitaap)</p>
+
+<div class="flowers">
+🌸 
+</div>
+
+</div>
+
+<!-- VISOR DE IMAGEN -->
+
+<div id="visorImagen">
+
+<img id="fotoGrande">
+
+<button id="cerrarFoto" onclick="cerrarFoto()">Cerrar ❌</button>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>
